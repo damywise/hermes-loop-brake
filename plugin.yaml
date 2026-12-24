@@ -24,6 +24,7 @@ tags:
 platforms:
   - linux
   - macos
+  - windows
 python_dependencies: []
 provides_tools: []
 provides_hooks:
